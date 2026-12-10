@@ -9,14 +9,14 @@ hero:
   alt: "Cartel de MexAI para la reunión de agosto de 2026 en CINVESTAV"
 # Inicio de los datos de Eventbrite
 eventbrite:
-  id: "1998433746131"
-  title: "Encuentro de agosto de 2026"
-  url: "https://www.eventbrite.com.mx/e/mexia-comunidad-de-ia-en-guadalajara-reunion-de-agosto-2026-tickets-1998433746131"
-  startsAt: "2026-08-28T00:00:00Z"
-  endsAt: "2026-08-28T02:00:00Z"
-  timezone: America/Mexico_City
-  venue: "CINVESTAV, Zapopan"
-  phase: past
+  id: '1998433746131'
+  title: 'MexIA: Comunidad de IA en Guadalajara, reunión de Agosto 2026'
+  url: 'https://www.eventbrite.com.mx/e/mexia-comunidad-de-ia-en-guadalajara-reunion-de-agosto-2026-tickets-1998433746131'
+  startsAt: '2026-08-28T00:00:00Z'
+  endsAt: '2026-08-28T02:00:00Z'
+  timezone: 'America/Mexico_City'
+  venue: 'CINVESTAV'
+  phase: 'past'
 # Fin de los datos de Eventbrite
 ---
 

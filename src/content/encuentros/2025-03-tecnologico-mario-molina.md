@@ -15,6 +15,17 @@ gallery:
     alt: "Ponente junto a una diapositiva de procesamiento de señales"
   - src: "/encuentros/fotos/2025-03-tecnologico-mario-molina/foto-03.jpg"
     alt: "Cartel del encuentro de marzo con las dos ponencias"
+# Inicio de los datos de Eventbrite
+eventbrite:
+  id: '1295197904799'
+  title: 'Comunidad de IA en Guadalajara, Marzo 2025'
+  url: 'https://www.eventbrite.com.mx/e/comunidad-de-ia-en-guadalajara-marzo-2025-tickets-1295197904799'
+  startsAt: '2025-03-27T00:00:00Z'
+  endsAt: '2025-03-27T02:00:00Z'
+  timezone: 'America/Mexico_City'
+  venue: 'Instituto Tecnologico Superior de Zapopan'
+  phase: 'past'
+# Fin de los datos de Eventbrite
 ---
 
 ## Charlas anunciadas

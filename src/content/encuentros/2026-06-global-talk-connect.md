@@ -9,13 +9,13 @@ hero:
   alt: "Cartel de Global Talk & Connect en REDi AMG"
 # Inicio de los datos de Eventbrite
 eventbrite:
-  id: "1991084662825"
-  title: "MexAI: Global Talk & Connect."
-  url: "https://www.eventbrite.com.mx/e/mexai-global-talk-connect-tickets-1991084662825"
-  startsAt: "2026-06-16T00:00:00Z"
-  endsAt: "2026-06-16T01:30:00Z"
-  timezone: America/Mexico_City
-  venue: "REDi AMG, Guadalajara"
-  phase: past
+  id: '1991084662825'
+  title: 'MexAI: Global Talk & Connect.'
+  url: 'https://www.eventbrite.com.mx/e/mexai-global-talk-connect-tickets-1991084662825'
+  startsAt: '2026-06-16T00:00:00Z'
+  endsAt: '2026-06-16T01:30:00Z'
+  timezone: 'America/Mexico_City'
+  venue: 'REDi AMG'
+  phase: 'past'
 # Fin de los datos de Eventbrite
 ---

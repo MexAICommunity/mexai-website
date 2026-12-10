@@ -14,13 +14,13 @@ gallery:
     alt: "Vista de la pantalla y los asistentes desde la sala"
 # Inicio de los datos de Eventbrite
 eventbrite:
-  id: "1992661117042"
-  title: "Encuentro de junio de 2026"
-  url: "https://www.eventbrite.com.mx/e/mexia-comunidad-de-ia-en-guadalajara-reunion-de-junio-2026-tickets-1992661117042"
-  startsAt: "2026-07-02T00:00:00Z"
-  endsAt: "2026-07-02T02:00:00Z"
-  timezone: America/Mexico_City
-  venue: "Ciudad Creativa Digital, Primer Complejo"
-  phase: past
+  id: '1992661117042'
+  title: 'MexIA: Comunidad de IA en Guadalajara, reunión de Junio 2026'
+  url: 'https://www.eventbrite.com.mx/e/mexia-comunidad-de-ia-en-guadalajara-reunion-de-junio-2026-tickets-1992661117042'
+  startsAt: '2026-07-02T00:00:00Z'
+  endsAt: '2026-07-02T02:00:00Z'
+  timezone: 'America/Mexico_City'
+  venue: 'Ciudad Creativa Digital. Primer Complejo'
+  phase: 'past'
 # Fin de los datos de Eventbrite
 ---

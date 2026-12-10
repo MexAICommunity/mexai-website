@@ -15,6 +15,17 @@ gallery:
     alt: "Vista del público y la pantalla durante la sesión"
   - src: "/encuentros/fotos/2025-05-wizeline/foto-03.jpg"
     alt: "Cartel del encuentro en Wizeline con las charlas anunciadas"
+# Inicio de los datos de Eventbrite
+eventbrite:
+  id: '1374488775929'
+  title: 'Comunidad de IA en Guadalajara, reunión de mayo 2025'
+  url: 'https://www.eventbrite.com.mx/e/comunidad-de-ia-en-guadalajara-reunion-de-mayo-2025-tickets-1374488775929'
+  startsAt: '2025-05-29T00:30:00Z'
+  endsAt: '2025-05-29T03:30:00Z'
+  timezone: 'America/Mexico_City'
+  venue: 'Wizeline'
+  phase: 'past'
+# Fin de los datos de Eventbrite
 ---
 
 ## Charlas anunciadas

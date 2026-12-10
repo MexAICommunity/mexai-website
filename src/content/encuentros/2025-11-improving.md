@@ -17,6 +17,17 @@ gallery:
     alt: "Ponentes con sus reconocimientos al cierre de la sesión"
   - src: "/encuentros/fotos/2025-11-improving/foto-04.jpg"
     alt: "Cartel del encuentro de noviembre en Improving"
+# Inicio de los datos de Eventbrite
+eventbrite:
+  id: '1969802578538'
+  title: 'Comunidad de IA en Guadalajara, reunión de noviembre 2025'
+  url: 'https://www.eventbrite.com.mx/e/comunidad-de-ia-en-guadalajara-reunion-de-noviembre-2025-tickets-1969802578538'
+  startsAt: '2025-11-27T00:00:00Z'
+  endsAt: '2025-11-27T02:00:00Z'
+  timezone: 'America/Mexico_City'
+  venue: 'Improving'
+  phase: 'past'
+# Fin de los datos de Eventbrite
 ---
 
 ## Charlas anunciadas
